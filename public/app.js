@@ -205,14 +205,17 @@
         '<path d="M22 40 L50 56 L78 40 M50 56 L50 90" fill="none" stroke="#8cc4d8" stroke-width="2.4"/>' +
         '<path d="M33 46 L44 52" stroke="#fff" stroke-width="4" stroke-linecap="round"/>';
     } else if (k === 'smor') {
-      s += '<rect x="18" y="46" width="64" height="34" rx="6" fill="#f4d57a" stroke="#c9a13c" stroke-width="3"/>' +
-        '<path d="M18 56 h64" stroke="#e6c05c" stroke-width="3"/>' +
-        '<path d="M30 46 v-8 h40 v8" fill="#f9e6a8" stroke="#c9a13c" stroke-width="2.6" stroke-linejoin="round"/>';
+      s += '<ellipse cx="50" cy="78" rx="40" ry="10" fill="#e9eef0" stroke="#b9c4c2" stroke-width="2.6"/>' +
+        '<path d="M22 50 L36 40 H80 L80 70 L66 80 H22 Z" fill="#f4d57a" stroke="#c9a13c" stroke-width="3" stroke-linejoin="round"/>' +
+        '<path d="M22 50 H66 L80 40 M66 50 V80" fill="none" stroke="#c9a13c" stroke-width="2.6" stroke-linejoin="round"/>' +
+        '<path d="M44 50 L58 40" stroke="#c9a13c" stroke-width="2" />' +
+        '<path d="M60 36 L88 14" stroke="#8b989c" stroke-width="7" stroke-linecap="round"/>' +
+        '<path d="M86 16 L94 10" stroke="#5f6a6e" stroke-width="7" stroke-linecap="round"/>';
     } else if (k === 'jarn') {
-      s += '<rect x="44" y="18" width="12" height="60" rx="3" fill="#9aa4a8" stroke="#5f6a6e" stroke-width="2.6"/>' +
-        '<path d="M34 18 h32 v9 h-32 z" fill="#b3bdc1" stroke="#5f6a6e" stroke-width="2.6" stroke-linejoin="round"/>' +
-        '<path d="M50 82 l-8 9 l16 0 z" fill="#8a959a" stroke="#5f6a6e" stroke-width="2.6" stroke-linejoin="round"/>' +
-        '<path d="M47 32 v30" stroke="#e3e8ea" stroke-width="2.4"/>';
+      s += '<g transform="rotate(30 50 50)">' +
+        '<rect x="30" y="12" width="40" height="8" rx="3" fill="#b3bdc1" stroke="#5f6a6e" stroke-width="2.6"/>' +
+        '<path d="M46 20 H54 V74 L50 92 L46 74 Z" fill="#9aa4a8" stroke="#5f6a6e" stroke-width="2.6" stroke-linejoin="round"/>' +
+        '<path d="M48.5 26 v40" stroke="#e3e8ea" stroke-width="2"/></g>';
     } else if (k === 'socker') {
       s += '<path d="M28 42 L50 30 L72 42 L72 70 L50 82 L28 70 Z" fill="#fbfbf8" stroke="#cfc9ba" stroke-width="3" stroke-linejoin="round"/>' +
         '<path d="M28 42 L50 54 L72 42 M50 54 L50 82" fill="none" stroke="#ded7c7" stroke-width="2.4"/>' +
@@ -226,10 +229,11 @@
         '<path d="M40 26 v10" stroke="#e7eeec" stroke-width="3"/>';
       if (k === 'mjolk') s += '<path d="M35 62 q15 6 30 0" stroke="#e3ddcc" stroke-width="2.4" fill="none"/>';
     } else if (k === 'honung') {
-      s += '<path d="M32 32 h36 v46 a8 8 0 0 1 -8 8 H40 a8 8 0 0 1 -8 -8 Z" fill="#f1c25e" stroke="#c48f2c" stroke-width="3" stroke-linejoin="round"/>' +
-        '<rect x="28" y="24" width="44" height="10" rx="4" fill="#e9d9ae" stroke="#c48f2c" stroke-width="2.6"/>' +
-        '<path d="M36 46 h28" stroke="#fff2c8" stroke-width="4" stroke-linecap="round"/>' +
-        '<path d="M66 40 q14 10 6 26" stroke="#c48f2c" stroke-width="2.4" fill="none"/>';
+      s += '<path d="M30 34 h40 v44 a8 8 0 0 1 -8 8 H38 a8 8 0 0 1 -8 -8 Z" fill="#f1c25e" stroke="#c48f2c" stroke-width="3" stroke-linejoin="round"/>' +
+        '<rect x="26" y="24" width="48" height="12" rx="4" fill="#e9d9ae" stroke="#c48f2c" stroke-width="2.6"/>' +
+        '<path d="M30 36 h40 v4 q-4 8 -8 0 q-4 -2 -6 6 q-3 8 -6 0 q-3 -6 -8 0 q-4 6 -6 -2 q-2 -4 -6 -2 Z" fill="#e3a93a"/>' +
+        '<path d="M50 54 l9 5 v10 l-9 5 l-9 -5 v-10 Z" fill="#fff2c8" stroke="#c48f2c" stroke-width="2.2" stroke-linejoin="round"/>' +
+        '<path d="M70 44 q6 2 6 10 q0 6 -4 6 q-4 0 -4 -6 Z" fill="#e3a93a"/>';
     } else if (k === 'olja') {
       s += '<path d="M42 20 h16 v12 l10 12 v40 a8 8 0 0 1 -8 8 H40 a8 8 0 0 1 -8 -8 V44 l10 -12 Z" fill="#e7e2a8" stroke="#b7a83e" stroke-width="3" stroke-linejoin="round"/>' +
         '<path d="M35 66 h30 v18 a5 5 0 0 1 -5 5 H40 a5 5 0 0 1 -5 -5 Z" fill="#d9c954" stroke="#b7a83e" stroke-width="2.4"/>' +
@@ -246,10 +250,12 @@
         '<path d="M50 78 q-10 10 2 18" fill="none" stroke="#8b989c" stroke-width="2.6"/>' +
         '<ellipse cx="41" cy="32" rx="6" ry="9" fill="#fff" opacity=".45"/>';
     } else if (k === 'gasol') {
-      s += '<rect x="30" y="30" width="40" height="56" rx="10" fill="#d9a65a" stroke="#a87833" stroke-width="3"/>' +
-        '<rect x="43" y="20" width="14" height="12" rx="3" fill="#b8b2a4" stroke="#7f7a6d" stroke-width="2.4"/>' +
-        '<path d="M30 48 h40" stroke="#a87833" stroke-width="2.4"/>' +
-        '<path d="M38 62 h24 M38 72 h16" stroke="#fff1d4" stroke-width="3" stroke-linecap="round"/>';
+      s += '<rect x="30" y="32" width="40" height="52" rx="12" fill="#d9a65a" stroke="#a87833" stroke-width="3"/>' +
+        '<path d="M34 34 V18 H66 V34" fill="none" stroke="#7f7a6d" stroke-width="4" stroke-linejoin="round"/>' +
+        '<rect x="44" y="24" width="12" height="10" rx="3" fill="#b8b2a4" stroke="#7f7a6d" stroke-width="2.4"/>' +
+        '<rect x="32" y="82" width="36" height="8" rx="2" fill="#a87833"/>' +
+        '<path d="M50 48 q-10 10 -4 20 q4 6 8 0 q6 -10 -4 -20 Z" fill="#3f7fd0"/>' +
+        '<path d="M50 58 q-4 4 -1 9 q2 2 4 0 q2 -5 -3 -9 Z" fill="#9cc8f2"/>';
     }
     return s + '</svg>';
   }
